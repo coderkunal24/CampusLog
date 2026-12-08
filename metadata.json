@@ -1,0 +1,6 @@
+{
+  "name": "CampusSlot",
+  "description": "CampusSlot & Lab Optimizer — Smart campus room, lab, and equipment scheduling assistant with conflict detection, priority scoring, and Gemini AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
